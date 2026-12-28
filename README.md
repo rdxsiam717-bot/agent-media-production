@@ -23,10 +23,10 @@ internet research, plus twelve deterministic tools. No external code.
 
 </div>
 
-## ⚙️ How it works
+## <img src="assets/header-how.svg" alt="How it works" width="100%"/>
 
 <div align="center">
-<img src="assets/workflow-loop.gif" alt="The Premium Operations loop" width="92%"/>
+<img src="assets/loop-timeline.gif" alt="The Premium Operations loop" width="92%"/>
 </div>
 
 Every task runs the same six-step loop:
@@ -45,9 +45,8 @@ Every task runs the same six-step loop:
 > demand. Tool outputs stay bounded. Retries are budgeted. Monitoring
 > wakes the model only on a verified state change.
 
-<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
 
-## 🛡️ Deterministic gates
+## <img src="assets/header-gates.svg" alt="Deterministic gates" width="100%"/>
 
 <div align="center">
 <img src="assets/terminal-gates.gif" alt="Deterministic gates in action" width="92%"/>
@@ -72,12 +71,11 @@ Every task runs the same six-step loop:
 relative paths, no environment variables, no credentials.
 `media_qc.py` additionally calls `ffmpeg` and `ffprobe` when present.</sub>
 
-<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
 
-## 🤖 Agent structure, capped
+## <img src="assets/header-agents.svg" alt="Capped agent structure" width="100%"/>
 
 <div align="center">
-<img src="assets/agent-structure.gif" alt="Capped agent structure" width="92%"/>
+<img src="assets/agent-orgchart.gif" alt="Capped agent structure" width="92%"/>
 </div>
 
 Parallelism is spent only where it beats its context cost:
@@ -93,12 +91,11 @@ Parallelism is spent only where it beats its context cost:
 > A worker claim never counts as completion until the main agent
 > verifies it.
 
-<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
 
-## 🎬 Video creation, any niche
+## <img src="assets/header-video.svg" alt="Video creation, any niche" width="100%"/>
 
 <div align="center">
-<img src="assets/video-pipeline.gif" alt="Video pipeline, any niche" width="92%"/>
+<img src="assets/video-filmstrip.gif" alt="Video pipeline, any niche" width="92%"/>
 </div>
 
 Shorts and longforms from plain instructions, in any niche:
@@ -112,12 +109,11 @@ in [references/video-production.md](references/video-production.md).
 | **Short** | 30–55 seconds, 75–140 words | inside 2 seconds | 1080×1920 |
 | **Longform** | 8–12 minutes, ~150 words/min | inside 30 seconds | 1920×1080 |
 
-<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
 
-## 🔐 Safety gate
+## <img src="assets/header-safety.svg" alt="Safety gate" width="100%"/>
 
 <div align="center">
-<img src="assets/safety-gate.gif" alt="Safety gate auditing a third-party skill" width="92%"/>
+<img src="assets/safety-shield.gif" alt="Safety gate auditing a third-party skill" width="92%"/>
 </div>
 
 No third-party skill, pack or installer enters this system unaudited.
@@ -126,12 +122,11 @@ pipe-to-shell installs and runtime instruction downloads, and prices
 the token cost before anything is installed. Ideas get cherry-picked
 into in-house skills. Packs stay out.
 
-<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
 
-## 📊 Results
+## <img src="assets/header-results.svg" alt="Measured results" width="100%"/>
 
 <div align="center">
-<img src="assets/measured-results.gif" alt="Measured results" width="92%"/>
+<img src="assets/results-gauges.gif" alt="Measured results" width="92%"/>
 </div>
 
 Measured at build time, 28 December 2026:
@@ -145,10 +140,13 @@ Measured at build time, 28 December 2026:
   measured roughly 14,600 tokens per turn if all were installed.
   This skill replaces that pile with one lean body.
 
-<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
 
 
-## ⚡ One-paste install for any AI
+## <img src="assets/header-install.svg" alt="One-paste install" width="100%"/>
+
+<div align="center">
+<img src="assets/onepaste-chat.gif" alt="One-paste install chat" width="92%"/>
+</div>
 
 Copy the whole block below and paste it into **any AI** — Muse,
 Claude, ChatGPT, Gemini, DeepSeek, Codex, Cursor or any agent with
@@ -198,10 +196,10 @@ the owner. Do not modify the repository. Install locally only.
 it to your AI, and paste the same block. Chat-only models without
 file access can simply adopt `SYSTEM-PROMPT.md` as instructions.</sub>
 
-## 🌍 Install anywhere
+## <img src="assets/header-anywhere.svg" alt="Install anywhere" width="100%"/>
 
 <div align="center">
-<img src="assets/install-anywhere.gif" alt="Install on any AI provider" width="92%"/>
+<img src="assets/install-orbit.gif" alt="Install on any AI provider" width="92%"/>
 </div>
 
 Full matrix in [INSTALL.md](INSTALL.md). Short version:
@@ -222,7 +220,6 @@ Adapters included: [AGENTS.md](AGENTS.md) · [CLAUDE.md](CLAUDE.md) ·
 essential: the method and gates stay identical, run by hand as
 checklists.
 
-<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
 
 ## 🗂️ Repository layout
 
